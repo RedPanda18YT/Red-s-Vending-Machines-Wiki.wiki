@@ -8,4 +8,4 @@ smooth stone on the corners of the crafting table, one stone button on the right
 them different colors. default color is grey. Two special crafting recipes for my vending machine and Zap's
 custom vending machine (someone who inspired me to make this mod and helped with the textures. his youtube is
 **[Here](https://www.youtube.com/@zap_foxx)**)
-![vendingmachinerecipe1](https://github.com/RedPanda18YT/Red-s-Vending-Machines-Wiki/assets/81587012/7909ad22-d123-46b6-a936-c7a89cfca1cf)
+![vendingmachinerecipe1](https://github.com/RedPanda18YT/Red-s-Vending-Machines-Wiki/assets/81587012/7eec54c2-0be8-4282-8282-523771fb0716)
