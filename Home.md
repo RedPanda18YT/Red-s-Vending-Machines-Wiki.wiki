@@ -9,7 +9,7 @@ them different colors. default color is grey. Two special crafting recipes for m
 custom vending machine (someone who inspired me to make this mod and helped with the textures. his youtube is
 **[Here](https://www.youtube.com/@zap_foxx)**
 ![vendingmachinerecipe1](https://github.com/RedPanda18YT/Red-s-Vending-Machines-Wiki/assets/81587012/1a6d38f1-a629-4c60-b8e9-cb61030ac9fc)
-forge page for this mod)
+
 
 Sodas:
 ----------
