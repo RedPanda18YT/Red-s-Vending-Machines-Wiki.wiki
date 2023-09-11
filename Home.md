@@ -10,6 +10,6 @@ Welcome to the Red's Vending Machines Wiki!
 ![sodas](https://github.com/RedPanda18YT/Red-s-Vending-Machines-Wiki/assets/81587012/7611f0fd-a8a2-4f7b-aac1-5def876a8bda)
 
 
-**[Soda Vending Machines](https://github.com/RedPanda18YT/Red-s-Vending-Machines-Wiki/wiki/Soda-Vending-Machines)**
+**[Soda Vending Machines (WIP)](https://github.com/RedPanda18YT/Red-s-Vending-Machines-Wiki/wiki/Soda-Vending-Machines)**
 
-**[Liquid Vending Machines](https://github.com/RedPanda18YT/Red-s-Vending-Machines-Wiki/wiki/Liquid-Vending-Machines)**
+**[Liquid Vending Machines (WIP)](https://github.com/RedPanda18YT/Red-s-Vending-Machines-Wiki/wiki/Liquid-Vending-Machines)**
